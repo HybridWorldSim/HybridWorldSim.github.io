@@ -186,53 +186,6 @@
     <i class="fas fa-chevron-up"></i>
   </button>
 
-  <!-- More Works Dropdown -->
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <div class="works-list">
-        <!-- TODO: Replace with your lab's related works -->
-        <a href="https://arxiv.org/abs/PAPER_ID_1" class="work-item" target="_blank">
-          <div class="work-info">
-            <!-- TODO: Replace with actual paper title -->
-            <h5>Paper Title 1</h5>
-            <!-- TODO: Replace with brief description -->
-            <p>Brief description of the work and its main contribution.</p>
-            <!-- TODO: Replace with venue and year -->
-            <span class="work-venue">Conference/Journal 2024</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <!-- TODO: Add more related works or remove extra items -->
-        <a href="https://arxiv.org/abs/PAPER_ID_2" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 2</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-        <a href="https://arxiv.org/abs/PAPER_ID_3" class="work-item" target="_blank">
-          <div class="work-info">
-            <h5>Paper Title 3</h5>
-            <p>Brief description of the work and its main contribution.</p>
-            <span class="work-venue">Conference/Journal 2023</span>
-          </div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
-    </div>
-  </div>
 
   <main id="main-content">
   <section class="hero">
@@ -243,28 +196,43 @@
             <!-- TODO: Replace with your paper title -->
             <h1 class="title is-1 publication-title">HybridWorldSim: A Scalable and Controllable High-fidelity Simulator for Autonomous Driving</h1>
             <div class="is-size-5 publication-authors">
-              <!-- TODO: Replace with your paper authors and their personal links -->
-              <span class="author-block">
-                <a href="FIRST AUTHOR PERSONAL LINK" target="_blank">First Author</a><sup>*</sup>,</span>
-                <span class="author-block">
-                  <a href="SECOND AUTHOR PERSONAL LINK" target="_blank">Second Author</a><sup>*</sup>,</span>
-                  <span class="author-block">
-                    <a href="THIRD AUTHOR PERSONAL LINK" target="_blank">Third Author</a>
-                  </span>
+              <span class="author-block"><a href="https://scholar.google.com/citations?hl=zh-CN&amp;user=a13j8n0AAAAJ" target="_blank">Qiang Li</a><sup>1*</sup>,</span>
+              <span class="author-block"><a href="https://github.com/Asparagus15" target="_blank">Yingwenqi Jiang</a><sup>1,2*</sup>,</span>
+              <span class="author-block">Tuoxi Li<sup>1</sup>,</span>
+              <span class="author-block">Duyu Chen<sup>1</sup>,</span>
+              <span class="author-block"><a href="https://xiangfeng66.github.io/" target="_blank">Xiang Feng</a><sup>1,2</sup>,</span>
+              <span class="author-block">Yucheng Ao<sup>3</sup>,</span>
+              <span class="author-block">Shangyue Liu<sup>1</sup>,</span>
+              <span class="author-block">Xingchen Yu<sup>3</sup>,</span>
+              <span class="author-block"><a href="http://gcl.ustc.edu.cn/en/authors/cyc/" target="_blank">Youcheng Cai</a><sup>3</sup>,</span>
+              <span class="author-block"><a href="https://lym29.github.io/" target="_blank">Yumeng Liu</a><sup>3†</sup>,</span>
+              <span class="author-block"><a href="https://yuexinma.me/aboutme.html" target="_blank">Yuexin Ma</a><sup>2†</sup>,</span>
+              <span class="author-block">Xin Hu<sup>1§</sup>,</span>
+              <span class="author-block"><a href="https://scholar.google.com/citations?user=zO5iemAAAAAJ&amp;hl=zh-CN" target="_blank">Li Liu</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="https://www.linkedin.com/in/yu-zhang-robotics/" target="_blank">Yu Zhang</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="https://www.linkedin.com/in/linkun-xu-0880114a" target="_blank">Linkun Xu</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="https://www.linkedin.com/in/bingtao-gao-22783a6" target="_blank">Bingtao Gao</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="https://www.linkedin.com/in/%E5%AD%A6%E6%B8%8A-%E7%8E%8B-2aa378179/" target="_blank">Xueyuan Wang</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="https://zsc.github.io/" target="_blank">Shuchang Zhou</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="https://scholar.google.com/citations?user=697UEEIAAAAJ&amp;hl=en" target="_blank">Xianming Liu</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="http://staff.ustc.edu.cn/~lgliu/" target="_blank">Ligang Liu</a><sup>3</sup></span>
                   </div>
 
                   <div class="is-size-5 publication-authors">
-                    <!-- TODO: Replace with your institution and conference/journal info -->
-                    <span class="author-block">Institution Name<br>Conference name and year</span>
-                    <!-- TODO: Remove this line if no equal contribution -->
-                    <span class="eql-cntrb"><small><br><sup>*</sup>Indicates Equal Contribution</small></span>
+              <span class="author-block"><sup>1</sup>XPeng Motors</span>
+              <span class="author-block"><sup>2</sup>ShanghaiTech University</span>
+              <span class="author-block"><sup>3</sup>University of Science and Technology of China</span>
+              <span class="eql-cntrb"><small><br><sup>*</sup>Equal contribution&nbsp;&nbsp;&nbsp;
+              <sup>†</sup>Corresponding author&nbsp;&nbsp;
+              <sup>§</sup>Project Leader&nbsp;&nbsp;
+              <sup>1,2</sup>Work done while interning at XPeng Motors.</small></span>
                   </div>
 
                   <div class="column has-text-centered">
                     <div class="publication-links">
                          <!-- TODO: Update with your arXiv paper ID -->
                       <span class="link-block">
-                        <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
+                        <a href="https://www.arxiv.org/abs/2511.22187" target="_blank"
                         class="external-link button is-normal is-rounded is-dark">
                         <span class="icon">
                           <i class="fas fa-file-pdf"></i>
@@ -273,14 +241,14 @@
                       </a>
                     </span>
 
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
+                <!-- TODO: Update with your arXiv paper ID -->
                     <span class="link-block">
-                      <a href="static/pdfs/supplementary_material.pdf" target="_blank"
+                    <a href="https://www.arxiv.org/pdf/2511.22187" target="_blank"
                       class="external-link button is-normal is-rounded is-dark">
                       <span class="icon">
-                        <i class="fas fa-file-pdf"></i>
+                      <i class="ai ai-arxiv"></i>
                       </span>
-                      <span>Supplementary</span>
+                    <span>arXiv</span>
                     </a>
                   </span>
 
@@ -291,20 +259,21 @@
                     <span class="icon">
                       <i class="fab fa-github"></i>
                     </span>
-                    <span>Code</span>
+                    <span>Code (Coming Soon)</span>
                   </a>
                 </span>
 
-                <!-- TODO: Update with your arXiv paper ID -->
+                  <!-- TODO: Add your dataset link or remove this section -->
                 <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
+                    <a href="static/pdfs/supplementary_material.pdf" target="_blank"
                   class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
-                    <i class="ai ai-arxiv"></i>
+                      <i class="fa fa-database"></i>
                   </span>
-                  <span>arXiv</span>
+                    <span>Dataset (Coming Soon)</span>
                 </a>
               </span>
+
             </div>
           </div>
         </div>
@@ -315,21 +284,18 @@
 
 
 <!-- Teaser video-->
-<section class="hero teaser">
+<!-- <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
-      <!-- TODO: Replace with your teaser video -->
       <video poster="" id="tree" autoplay controls muted loop height="100%" preload="metadata">
-        <!-- TODO: Add your video file path here -->
         <source src="static/videos/banner_video.mp4" type="video/mp4">
       </video>
-      <!-- TODO: Replace with your video description -->
       <h2 class="subtitle has-text-centered">
         Aliquam vitae elit ullamcorper tellus egestas pellentesque. Ut lacus tellus, maximus vel lectus at, placerat pretium mi. Maecenas dignissim tincidunt vestibulum. Sed consequat hendrerit nisl ut maximus. 
       </h2>
     </div>
   </div>
-</section>
+</section> -->
 <!-- End teaser video -->
 
 <!-- Paper abstract -->
@@ -341,7 +307,7 @@
         <div class="content has-text-justified">
           <!-- TODO: Replace with your paper abstract -->
           <p>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin ullamcorper tellus sed ante aliquam tempus. Etiam porttitor urna feugiat nibh elementum, et tempor dolor mattis. Donec accumsan enim augue, a vulputate nisi sodales sit amet. Proin bibendum ex eget mauris cursus euismod nec et nibh. Maecenas ac gravida ante, nec cursus dui. Vivamus purus nibh, placerat ac purus eget, sagittis vestibulum metus. Sed vestibulum bibendum lectus gravida commodo. Pellentesque auctor leo vitae sagittis suscipit.
+            Realistic and controllable simulation is critical for advancing end-to-end autonomous driving, yet existing approaches often struggle to support novel view synthesis under large viewpoint changes or to ensure geometric consistency. We introduce <strong>HybridWorldSim</strong>, a hybrid simulation framework that integrates multi-traversal neural reconstruction for static backgrounds with generative modeling for dynamic agents. This unified design addresses key limitations of previous methods, enabling the creation of diverse and high-fidelity driving scenarios with reliable visual and spatial consistency. To facilitate robust benchmarking, we further release a new multi-traversal dataset <strong>MIRROR</strong> that captures a wide range of routes and environmental conditions across different cities. Extensive experiments demonstrate that HybridWorldSim surpasses previous state-of-the-art methods, providing a practical and scalable solution for high-fidelity simulation and a valuable resource for research and development in autonomous driving.
           </p>
         </div>
       </div>
@@ -350,122 +316,263 @@
 </section>
 <!-- End paper abstract -->
 
-
-<!-- Image carousel -->
-<section class="hero is-small">
-  <div class="hero-body">
-    <div class="container">
-      <div id="results-carousel" class="carousel results-carousel">
-       <div class="item">
-        <!-- TODO: Replace with your research result images -->
-        <img src="static/images/carousel1.jpg" alt="First research result visualization" loading="lazy"/>
-        <!-- TODO: Replace with description of this result -->
-        <h2 class="subtitle has-text-centered">
-          First image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel2.jpg" alt="Second research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-          Second image description.
-        </h2>
-      </div>
-      <div class="item">
-        <!-- Your image here -->
-        <img src="static/images/carousel3.jpg" alt="Third research result visualization" loading="lazy"/>
-        <h2 class="subtitle has-text-centered">
-         Third image description.
-       </h2>
-     </div>
-     <div class="item">
-      <!-- Your image here -->
-      <img src="static/images/carousel4.jpg" alt="Fourth research result visualization" loading="lazy"/>
-      <h2 class="subtitle has-text-centered">
-        Fourth image description.
-      </h2>
-    </div>
-  </div>
-</div>
-</div>
-</section>
-<!-- End image carousel -->
-
-
-
-
-<!-- Youtube video -->
-<section class="hero is-small is-light">
-  <div class="hero-body">
-    <div class="container">
-      <!-- Paper video. -->
-      <h2 class="title is-3">Video Presentation</h2>
-      <div class="columns is-centered has-text-centered">
-        <div class="column is-four-fifths">
-          
-          <div class="publication-video">
-            <!-- TODO: Replace with your YouTube video ID -->
-            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
-          </div>
+<section class="section body">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+      <h2 class="title is-3">Overview</h2>
+        <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths ">
+        <div class="content has-text-justified">
+          <tr>
+            <td>
+              <div class="row">
+                <div class="col">
+                  <div align="center">
+                    <img src="static/images/teaser.png" alt="Image description" width="100%">
+                  </div> 
+                </div>
+              </div>
+              <div class="columns is-centered has-text-centered">
+                <div class="column">
+                <!-- <div class="content has-text-justified interpolation-panel"> -->
+                <div class="content has-text-justified ">
+                    <p style="font-size: 18px;margin-top: 10px;"> 
+                      We introduce <strong>HybridWorldSim</strong>, a scalable simulator that couples multi-trajectory neural reconstruction for static backgrounds with generative modeling for dynamic agents.
+                      It enables:
+                      <li>Flexible scene extension allows newly collected data as reference videos, enabling new dynamic objects to be incorporated into the simulator with high-fidelity from any viewpoint. This extension requires no retraining, ensuring high scalability and efficiency for diverse simulation scenarios.</li>
+                      <li>Environment and lighting control via latent-space manipulation in Hybrid Gaussians.</li>
+                      <li>Dynamic-agent editing, which supports a wide range of vehicle types and behaviors.</li>
+                    </p>
+                </div>
+              </div>
+            </div>
+            </td>
+          </tr>
+        </div>
+        </div>
         </div>
       </div>
     </div>
   </div>
 </section>
-<!-- End youtube video -->
+
+<section class="section body">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+      <h2 class="title is-3">Dataset</h2>
+        <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths ">
+        <div class="content has-text-justified">
+          <tr>
+            <td>
+              <div class="row">
+                <div class="col">
+                  <div align="center">
+                    <img src="static/images/dataset.png" alt="Image description" width="100%">
+                  </div> 
+                </div>
+              </div>
+              <div class="columns is-centered has-text-centered">
+                <div class="column">
+                <!-- <div class="content has-text-justified interpolation-panel"> -->
+                <div class="content has-text-justified ">
+                    <p style="font-size: 18px;margin-top: 10px;"> 
+                      We present our multi-traversal driving dataset <strong>MIRROR</strong>, collected using various mass-production vehicles, each equipped with a standardized seven-camera rig providing 360-degree coverage. 
+                      MIRROR dataset captures realistic driving patterns through naturalistic driving behaviors, demonstrates rich multi-traversal diversity with repeated passes through identical regions, and encompasses diverse environmental conditions including varying weather and illumination. 
+                    </p>
+                </div>
+              </div>
+            </div>
+            </td>
+          </tr>
+        </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section body">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+      <h2 class="title is-3">Pipeline</h2>
+        <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths ">
+        <div class="content has-text-justified">
+          <tr>
+            <td>
+              <div class="row">
+                <div class="col">
+                  <div align="center">
+                    <img src="static/images/pipeline.png" alt="Image description" width="100%">
+                  </div> 
+                </div>
+              </div>
+              <div class="columns is-centered has-text-centered">
+                <div class="column">
+                <!-- <div class="content has-text-justified interpolation-panel"> -->
+                <div class="content has-text-justified ">
+
+                    <p style="font-size: 18px;margin-top: 10px;"> 
+                        Our framework consists of two main stages: static scene reconstruction and dynamic scene generation. 
+                        The static stage uses a hybrid 3D Gaussian representation to reconstruct scenes from multiple trajectories, with a multi-node design and trajectory embeddings to decouple scene components and environmental conditions. 
+                        Given a source view image and a target view, the dynamic stage combines the reconstructed static scene with diffusion-based vehicle generation to synthesize view-consistent dynamic agents.
+                    </p>
+                </div>
+              </div>
+            </div>
+            </td>
+          </tr>
+        </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 
 <!-- Video carousel -->
 <section class="hero is-small">
   <div class="hero-body">
     <div class="container">
-      <h2 class="title is-3">Another Carousel</h2>
+      <h2 class="title is-3">Simulation Results</h2>
+      <div class="content has-text-justified ">
+        <p style="font-size: 18px;margin-bottom: 0rem;margin-top: 2rem;"> 
+          We show the original reference data (left) with our synthesized results from novel perspectives (right). 
+        </p>
+      </div>
       <div id="results-carousel" class="carousel results-carousel">
-        <div class="item item-video1">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video1" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel1.mp4" type="video/mp4">
+       <div class="item">
+        <div class="video-pair">
+          <video controls muted loop preload="metadata">
+            <source src="static/videos/gallery/1_ori_.mp4" type="video/mp4">
+          </video>
+          <video controls muted loop preload="metadata">
+            <source src="static/videos/gallery/1_s_rot_10.mp4" type="video/mp4">
           </video>
         </div>
-        <div class="item item-video2">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video2" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel2.mp4" type="video/mp4">
+      </div>
+      <div class="item">
+        <div class="video-pair">
+          <video controls muted loop preload="metadata">
+            <source src="static/videos/gallery/6_ori_.mp4" type="video/mp4">
+          </video>
+          <video controls muted loop preload="metadata">
+            <source src="static/videos/gallery/6_l3_.mp4" type="video/mp4">
           </video>
         </div>
-        <div class="item item-video3">
-          <!-- TODO: Add poster image for better preview -->
-          <video poster="" id="video3" controls muted loop height="100%" preload="metadata">
-            <!-- Your video file here -->
-            <source src="static/videos/carousel3.mp4" type="video/mp4">
+      </div>
+      <div class="item">
+        <div class="video-pair">
+          <video controls muted loop preload="metadata">
+            <source src="static/videos/gallery/8_ori_.mp4" type="video/mp4">
+          </video>
+          <video controls muted loop preload="metadata">
+            <source src="static/videos/gallery/8_r3_.mp4" type="video/mp4">
+          </video>
+        </div>
+     </div>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+<!-- End video carousel -->
+
+<!-- Static Scene Reconstruction -->
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3">Static Scene Reconstruction Comparison</h2>
+      <div class="content has-text-justified ">
+        <p style="font-size: 18px;"> 
+          We compare our static scene reconstruction module with OmniRe on <strong>single-traversal</strong> data. 
+        </p>
+      </div>
+      <div class="video-list">
+        <div class="video-item">
+          <video controls muted loop preload="metadata">
+            <source src="static/videos/static/omnire.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="content has-text-justified ">
+          <p style="font-size: 18px;margin-bottom: 0rem;margin-top: 2rem;"> 
+            We compare our static scene reconstruction module with MTGS on <strong>multi-traversal</strong> data. 
+          </p>
+        </div>
+        <div class="video-item">
+          <video controls muted loop preload="metadata">
+            <source src="static/videos/static/mtgs.mp4" type="video/mp4">
           </video>
         </div>
       </div>
     </div>
   </div>
 </section>
-<!-- End video carousel -->
+<!-- End static scene reconstruction -->
 
+
+<!-- Dynamic Scene Editing -->
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3">Dynamic Scene Editing Comparison</h2>
+      <div class="content has-text-justified ">
+        <p style="font-size: 18px;margin-top: 10px;"> 
+          We compare with DriveEditor on vehicle translation tasks, where the target vehicle is displaced horizontally by identical offsets across both methods.
+        </p>
+      </div>
+      <div class="video-list">
+        <div class="video-item">
+          <video controls muted loop preload="metadata">
+            <source src="static/videos/dynamic/driveeditor.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End dynamic scene editing -->
+
+
+<!-- Youtube video -->
+<!-- <section class="hero is-small is-light">
+  <div class="hero-body">
+    <div class="container">
+      <h2 class="title is-3">Video Presentation</h2>
+      <div class="columns is-centered has-text-centered">
+        <div class="column is-four-fifths">
+          
+          <div class="publication-video">
+            <iframe src="https://www.youtube.com/embed/JkaxUblCGz0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section> -->
+<!-- End youtube video -->
 
 
 
 
 
 <!-- Paper poster -->
-<section class="hero is-small is-light">
+<!-- <section class="hero is-small is-light">
   <div class="hero-body">
     <div class="container">
       <h2 class="title">Poster</h2>
-
-      <!-- TODO: Replace with your poster PDF -->
       <iframe  src="static/pdfs/sample.pdf" width="100%" height="550">
           </iframe>
-        
       </div>
     </div>
-  </section>
+  </section> -->
 <!--End paper poster -->
 
 
@@ -480,12 +587,11 @@
           <span class="copy-text">Copy</span>
         </button>
       </div>
-      <pre id="bibtex-code"><code>@article{YourPaperKey2024,
-  title={Your Paper Title Here},
-  author={First Author and Second Author and Third Author},
-  journal={Conference/Journal Name},
-  year={2024},
-  url={https://your-domain.com/your-project-page}
+      <pre id="bibtex-code"><code>@article{li2025hybridworldsim,
+        title={HybridWorldSim: A Scalable and Controllable High-fidelity Simulator for Autonomous Driving}, 
+        author={Qiang Li and Yingwenqi Jiang and Tuoxi Li and Duyu Chen and Xiang Feng and Yucheng Ao and Shangyue Liu and Xingchen Yu and Youcheng Cai and Yumeng Liu and Yuexin Ma and Xin Hu and Li Liu and Yu Zhang and Linkun Xu and Bingtao Gao and Xueyuan Wang and Shuchang Zhou and Xianming Liu and Ligang Liu},
+        journal={arXiv preprint arXiv:2511.22187},
+        year={2025}
 }</code></pre>
     </div>
 </section>

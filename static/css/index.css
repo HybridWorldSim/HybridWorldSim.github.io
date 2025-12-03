@@ -283,6 +283,41 @@ body {
   height: auto;
 }
 
+.video-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+  /* margin-bottom: 0.1rem !important; */
+}
+
+.video-item {
+  background: var(--background-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 1.25rem;
+}
+
+.video-item video {
+  width: 100%;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.video-pair {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+}
+
+.video-pair video {
+  flex: 1;
+  width: 50%;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-md);
+}
+
 .results-carousel .subtitle {
   font-size: 1rem !important;
   color: var(--text-secondary);
@@ -645,6 +680,15 @@ code {
   .results-carousel .item {
     margin: 0.5rem;
     padding: 1rem;
+  }
+  
+  .video-pair {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .video-pair video {
+    width: 100%;
   }
   
   .teaser .hero-body {
